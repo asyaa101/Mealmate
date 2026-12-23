@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .page { @apply max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 space-y-6; }
+    .card { @apply bg-white rounded-2xl border border-beige p-4 sm:p-5; }
+    .card h3 { @apply text-lg font-semibold text-forest mb-3; }
+    .btn { @apply inline-flex items-center justify-center gap-1 rounded-full bg-forest px-4 py-2 text-sm font-medium text-white hover:opacity-90; }
+    .btn-outline { @apply inline-flex items-center justify-center gap-1 rounded-full border border-forest px-4 py-2 text-sm font-medium text-forest hover:bg-beige; }
+    .btn-danger { @apply text-sm text-red-700 underline; }
+    .link { @apply text-forest underline; }
+    .field { @apply rounded-lg border-gray-300 text-sm focus:border-sage focus:ring-sage max-w-full; }
+    .lbl { @apply flex flex-col gap-1 text-sm text-gray-700; }
+    .row { @apply flex flex-wrap items-end gap-3; }
+    .grid-cards { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-4; }
+    .tbl { @apply w-full text-left text-sm; }
+    .tbl th { @apply bg-beige p-2; }
+    .tbl td { @apply border-t border-beige p-2 align-top; }
+    .badge { @apply inline-block rounded-full bg-beige px-2 py-0.5 text-xs text-forest; }
+    .badge-warn { @apply inline-block rounded-full bg-amber-100 px-2 py-0.5 text-xs text-amber-800; }
+    .badge-bad { @apply inline-block rounded-full bg-red-100 px-2 py-0.5 text-xs text-red-800; }
+}
